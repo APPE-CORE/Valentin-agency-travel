@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { Destinations } from './components/Destinations';
-import { ChatBot } from './components/ChatBot';
 import { BookingModal } from './components/BookingModal';
 import { Footer } from './components/Footer';
 import { Testimonials } from './components/Testimonials';
@@ -77,7 +76,7 @@ function App() {
       </main>
 
       <Footer />
-      <ChatBot />
+      {/* <ChatBot /> */}
       
       <BookingModal 
         isOpen={isModalOpen} 
